@@ -1,0 +1,12 @@
+ul li {
+  display: flex;
+}
+.menu{
+  text-decoration:none;
+  color: brown;
+}
+.navbar{
+   display:flex;
+   gap:200px;
+   background-Color:green;
+}
